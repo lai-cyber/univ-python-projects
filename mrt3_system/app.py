@@ -9,7 +9,7 @@ st.markdown(
     <style>
     .stApp {background-color: white;
     color: #191716;
-    font-family: "Courier New", monospace:}
+    font-family: "Courier New", monospace;}
     </style>
     """, unsafe_allow_html=True)
 
