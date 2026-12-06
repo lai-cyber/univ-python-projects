@@ -1,19 +1,13 @@
 import streamlit as st
 from random import randint
+from pathlib import Path
 
+css_path = Path(__file__).parent / "assets" / "color.css"
+with open(css_path) as f:
+    st.markdown(f"<style>{f.read()}</style>", unsafe_allow_html=True)
+    
 st.title("MRT-3 First and Last Trip Schedule Information System")
 st.text("Mabuhay!")
-
-st.markdown(
-    """
-    <style>
-       .stApp {background-color: white;
-    color: #191716; }
-    .stApp, h1, h2, h3, p, label, span, li, input, 
-    button, th, td {font-family: "Courier New", monospace !important;}
-    h1 {text-align: center;}
-    </style>
-    """, unsafe_allow_html=True)
 
 # Travel Direction
 travel_direction = st.selectbox(
