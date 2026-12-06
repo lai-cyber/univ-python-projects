@@ -7,73 +7,11 @@ st.text("Mabuhay!")
 st.markdown(
     """
     <style>
-    /* MAIN BACKGROUND */
-.stApp {
-    background: linear-gradient(
-        135deg,
-        #EAF4FB,
-        #FFFFFF,
-        #FFF8E5
-    );
-    color: #191716;
-}
-
-/* FONT */
-.stApp, h1, h2, h3, p, label,
-span, li, input, button, th, td {
-    font-family: "Courier New", monospace !important;
-}
-
-/* MAIN TITLE */
-h1 {
-    color: #123B5D;
-    text-align: center;
-}
-
-/* SUBHEADINGS */
-h2, h3 {
-    color: #2878A8;
-}
-
-/* SELECT BOX */
-div[data-baseweb="select"] > div {
-    background-color: #EAF4FB;
-    border: 1px solid #2878A8;
-    border-radius: 10px;
-}
-
-/* TEXT INPUT */
-div[data-baseweb="input"] > div {
-    background-color: white;
-    border: 1px solid #2878A8;
-    border-radius: 10px;
-}
-
-/* BUTTONS */
-.stButton > button {
-    background-color: #123B5D;
-    color: white;
-    border-radius: 10px;
-    border: none;
-}
-
-/* BUTTON HOVER */
-.stButton > button:hover {
-    background-color: #2878A8;
-    color: white;
-    border: 1px solid #F4C542;
-}
-
-/* TABLE */
-[data-testid="stTable"] {
-    background-color: white;
-    border-radius: 10px;
-}
-
-/* SUCCESS MESSAGE */
-[data-testid="stAlert"] {
-    border-radius: 10px;
-}
+       .stApp {background-color: white;
+    color: #191716; }
+    .stApp, h1, h2, h3, p, label, span, li, input, 
+    button, th, td {font-family: "Courier New", monospace !important;}
+    h1 {text-align: center;}
     </style>
     """, unsafe_allow_html=True)
 
