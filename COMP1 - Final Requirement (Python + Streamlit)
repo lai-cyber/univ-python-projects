@@ -1,9 +1,17 @@
 import streamlit as st
 from random import randint
 
-
 st.title("MRT-3 First and Last Trip Schedule Information System")
-st.write("Mabuhay!")
+st.text("Mabuhay!")
+
+st.markdown(
+    """
+    <style>
+    .stApp {background-color: #f1faee;
+    color: #191716;
+    font-family: "Courier New", monospace:}
+    </style>
+    """, unsafe_allow_html=True)
 
 # Travel Direction
 travel_direction = st.selectbox(
@@ -166,8 +174,7 @@ elif travel_direction == "Southbound":
              st.subheader("View All Stations and Schedules")
              st.table(station_info) 
     
-        
-    
+
     # 2 - Search Station
     if menu_option == "Search Station":
             st.subheader("Search Station")
@@ -182,7 +189,6 @@ elif travel_direction == "Southbound":
                     st.error("No station found. Please check the station code or name.")
     
        
-    
     # 3 - Check Last Train Availability
     if menu_option == "Check Last Train Availability":
         st.subheader("Check Last Train Availability")
@@ -231,4 +237,3 @@ elif travel_direction == "Southbound":
                             st.info("The last trip may be adjusted. Please go to the station early.")
                     else:
                         st.error(f"Sorry, the last trip at {station_info[station_index][4]} has already left.")
-    
