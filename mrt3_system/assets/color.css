@@ -2,9 +2,9 @@
 .stApp {
     background: linear-gradient(
         135deg,
-        #EAF4FB,
-        #FFFFFF,
-        #FFF8E5
+        #3a7baa,
+        #bcb9b9,
+        #d4b461
     );
     color: #191716;
 }
@@ -17,13 +17,13 @@ span, li, input, button, th, td {
 
 /* MAIN TITLE */
 .stApp h1 {
-    color: #123B5D; !important;
+    color: #11476f; !important;
     text-align: center;
 }
 
 /* SUBHEADINGS */
 .stApp h2, .stApp h3 {
-    color: #2878A8; !important;
+    color: #11476f; !important;
 }
 
 /* SELECT BOX */
@@ -57,8 +57,34 @@ div[data-baseweb="input"] > div {
 
 /* TABLE */
 [data-testid="stTable"] {
-    background-color: white;
-    border-radius: 10px;
+    background-color: white !important;
+    border-radius: 10px !important;
+    overflow: hidden !important;
+}
+
+/* TABLE HEADER - BLUE */
+[data-testid="stTable"] thead th {
+    background-color: #123B5D !important;
+    color: white !important;
+    font-weight: bold !important;
+}
+
+/* ODD ROWS - YELLOW */
+[data-testid="stTable"] tbody tr:nth-child(odd) td {
+    background-color: #c0a353 !important;
+    color: #191716 !important;
+}
+
+/* EVEN ROWS - BLUE */
+[data-testid="stTable"] tbody tr:nth-child(even) td {
+    background-color: #5bacd8 !important;
+    color: #191716 !important;
+}
+
+/* TABLE BORDERS */
+[data-testid="stTable"] th,
+[data-testid="stTable"] td {
+    border: 1px solid #01213d !important;
 }
 
 /* SUCCESS MESSAGE */
