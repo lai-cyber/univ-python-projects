@@ -80,7 +80,6 @@ div[data-baseweb="input"] > div {
     background-color: #8ad6ff !important;
     color: #191716 !important;
 }
-}
 
 /* TABLE BORDERS */
 [data-testid="stTable"] th,
