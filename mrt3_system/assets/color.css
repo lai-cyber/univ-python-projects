@@ -16,28 +16,28 @@ span, li, input, button, th, td {
 }
 
 /* MAIN TITLE */
-h1 {
-    color: #123B5D;
+.stApp h1 {
+    color: #123B5D; !important;
     text-align: center;
 }
 
 /* SUBHEADINGS */
-h2, h3 {
-    color: #2878A8;
+.stApp h2, .stApp h3 {
+    color: #2878A8; !important;
 }
 
 /* SELECT BOX */
 div[data-baseweb="select"] > div {
-    background-color: #EAF4FB;
-    border: 1px solid #2878A8;
-    border-radius: 10px;
+    background-color: #EAF4FB !important;
+    border: 1px solid #2878A8 !important;
+    border-radius: 10px !important;
 }
 
 /* TEXT INPUT */
 div[data-baseweb="input"] > div {
-    background-color: white;
-    border: 1px solid #2878A8;
-    border-radius: 10px;
+    background-color: white !important;
+    border: 1px solid #2878A8 !important;
+    border-radius: 10px !important;
 }
 
 /* BUTTONS */
