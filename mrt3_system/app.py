@@ -1,6 +1,10 @@
 import streamlit as st
 from random import randint
 
+with open("assets/color.css") as f:
+    st.markdown(f"<style>{f.read()} </style>",
+        unsafe_allow_html=True)
+
 st.title("MRT-3 First and Last Trip Schedule Information System")
 st.text("Mabuhay!")
 
