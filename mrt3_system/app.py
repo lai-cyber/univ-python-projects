@@ -80,7 +80,7 @@ if travel_direction == "Northbound":
         if search_station != "":
             found = False
             for i in range(1, len(station_info)):
-               if search_station == station_info[i][0] or search_station == station_info[i][1]:
+               if search_station.lower() == station_info[i][0].lower() or search_station.lower() == station_info[i][1].lower():
                    st.table([station_info[0], station_info[i]])
                    found = True
             if found == False:
@@ -94,7 +94,7 @@ if travel_direction == "Northbound":
          if search_last_train != "":
             found = False
             for i in range(1, len(station_info)):
-               if search_last_train == station_info[i][0] or search_last_train == station_info[i][1]:
+               if search_last_train.lower() == station_info[i][0].lower() or search_last_train.lower() == station_info[i][1].lower():
                    found = True
                    station_index = i
                 
@@ -184,7 +184,7 @@ elif travel_direction == "Southbound":
             if search_station != "":
                 found = False
                 for i in range(1, len(station_info)):
-                   if search_station == station_info[i][0] or search_station == station_info[i][1]:
+                   if search_station.lower() == station_info[i][0].lower() or search_station.lower() == station_info[i][1].lower():
                        st.table([station_info[0], station_info[i]])
                        found = True
                 if found == False:
@@ -199,7 +199,7 @@ elif travel_direction == "Southbound":
         if search_last_train != "":
             found = False
             for i in range(1, len(station_info)):
-                if search_last_train == station_info[i][0] or search_last_train == station_info[i][1]:
+                if search_last_train.lower() == station_info[i][0].lower() or search_last_train.lower() == station_info[i][1].lower():
                        found = True
                        station_index = i
                     
