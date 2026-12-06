@@ -7,7 +7,7 @@ st.text("Mabuhay!")
 st.markdown(
     """
     <style>
-    .stApp {background-color: #f1faee;
+    .stApp {background-color: white;
     color: #191716;
     font-family: "Courier New", monospace:}
     </style>
