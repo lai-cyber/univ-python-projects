@@ -71,14 +71,15 @@ div[data-baseweb="input"] > div {
 
 /* ODD ROWS - YELLOW */
 [data-testid="stTable"] tbody tr:nth-child(odd) td {
-    background-color: #c0a353 !important;
+    background-color: #f5d376 !important;
     color: #191716 !important;
 }
 
 /* EVEN ROWS - BLUE */
 [data-testid="stTable"] tbody tr:nth-child(even) td {
-    background-color: #5bacd8 !important;
+    background-color: #8ad6ff !important;
     color: #191716 !important;
+}
 }
 
 /* TABLE BORDERS */
