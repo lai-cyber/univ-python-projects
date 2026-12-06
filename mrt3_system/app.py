@@ -11,6 +11,7 @@ st.markdown(
     color: #191716; }
     .stApp, h1, h2, h3, p, label, span, li, input, 
     button, th, td {font-family: "Courier New", monospace !important;}
+    h1 {text-align: center;}
     </style>
     """, unsafe_allow_html=True)
 
