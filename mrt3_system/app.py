@@ -31,32 +31,31 @@ if travel_direction != None:
 if travel_direction == "Northbound":
  # NORTHBOUND
     station_info = [["CODE",  "NAME",   "LOCATION",   "FIRST TRIP",   "LAST TRIP"],
-                ["YL13", "Taft Avenue", "Makati City", "last station",  "last station"],
-                ["YL12", "Magallanes", "Makati City", "5:04 AM", "10:56 PM"],
-                ["YL11", "Ayala", "Makati City", "5:02 AM", "10:56 PM"],
-                ["YL10", "Buendia", "Makati City", "5:00 AM", "10:54 PM"],
-                ["YL9", "Guadalupe", "Makati City", "4:56 AM", "10:50 PM"],
-                ["YL8", "Boni", "Mandaluyong City", "4:54 AM", "10:48 PM"],
-                ["YL7", "Shaw Boulevard", "Mandaluyong City", "4:52 AM", "10:46 PM"],
-                ["YL6", "Ortigas", "Pasig City", "4:51 AM", "10:45 PM"],
-                ["YL5", "Santalon-Annapolis", "Quezon City", "4:49 AM", "9:41 PM"],
-                ["YL4", "Araneta Center-Cubao", "Quezon City", "4:46 AM", "9:38 PM"],
-                ["YL3", "GMA - Kamuning", "Quezon City", "4:40 AM", "10:34 PM"],
-                ["YL2", "Quezon Avenue", "Quezon City", "4:38 AM", "10:32 PM"],
-                ["YL1", "North Avenue", "Quezon City", "4:36 AM", "10:30 PM"]]
+                    ["YL13", "Taft Avenue", "Pasay City", "5:18 AM",  "11:09 PM "],
+                    ["YL12", "Magallanes", "Makati City", "5:22 AM", "11:13 PM"],
+                    ["YL11", "Ayala", "Makati City", "5:24 AM", "11:15 PM"],
+                    ["YL10", "Buendia", "Makati City", "5:26 AM", "11:17 PM"],
+                    ["YL9", "Guadalupe", "Makati City", "5:30 AM", "11:21 PM"],
+                    ["YL8", "Boni", "Mandaluyong City", "5:32 AM", "11:23 PM"],
+                    ["YL7", "Shaw Boulevard", "Mandaluyong City", "5:34 AM", "11:25 PM"],
+                    ["YL6", "Ortigas", "Pasig City", "5:35 AM", "11:26 PM"],
+                    ["YL5", "Santalon-Annapolis", "Quezon City", "5:39 AM", "11:30 PM"],
+                    ["YL4", "Araneta Center-Cubao", "Quezon City", "5:42 AM", "11:33 PM"],
+                    ["YL3", "GMA - Kamuning", "Quezon City", "5:46 AM", "11:37 PM"],
+                    ["YL2", "Quezon Avenue", "Quezon City", "5:48 AM", "11:39 PM"],
+                    ["YL1", "North Avenue", "Quezon City", "last station", "last station"]]
 
-    station_hours = [["5:04", "22:56"],
-                ["5:02", "22:56"],
-                ["5:00", "22:54"],
-                ["4:56", "22:50"],
-                ["4:54", "22:48"],
-                ["4:52", "22:46"],
-                ["4:51", "22:45"],
-                ["4:49", "21:41"],
-                ["4:46", "21:38"],
-                ["4:40", "22:34"],
-                ["4:38", "22:32"],
-                ["4:36", "22:30"]]
+    station_hours = [["5:22", "23:13"],
+                    ["5:24", "23:15"],
+                    ["5:26", "23:17"],
+                    ["5:30", "23:21"],
+                    ["5:32", "23:23"],
+                    ["5:34", "23:25"],
+                    ["5:35", "23:26"],
+                    ["5:39", "23:30"],
+                    ["5:42", "23:33"],
+                    ["5:46", "23:37"],
+                    ["5:48", "23:39"]]
 
     train_status = ["On Time", "Minor Delay", "Adjusted Last Trip"]
 
@@ -107,7 +106,7 @@ if travel_direction == "Northbound":
                 st.write(f"Last Trip: {station_info[station_index][4]}")
                 st.write(f"Train Status: {train_status[status - 1]}")
 
-                if station_code == "YL13":
+                if station_code == "YL1":
                     st.warning("This is the last station. No trains depart from here.")
                 else:
                     current_time = st.time_input("Enter current time (HH:MM): ")
@@ -133,34 +132,34 @@ if travel_direction == "Northbound":
 
 elif travel_direction == "Southbound":
 # SOUTHBOUND
-
     station_info = [["CODE",  "NAME",   "LOCATION",   "FIRST TRIP",   "LAST TRIP"],
-                     ["YL1", "North Avenue", "Quezon City", "4:36 AM", "10:30 PM"],
-                     ["YL2", "Quezon Avenue", "Quezon City", "4:38 AM", "10:32 PM"],
-                     ["YL3", "GMA - Kamuning", "Quezon City", "4:40 AM", "10:34 PM"],
-                     ["YL4", "Araneta Center-Cubao", "Quezon City", "4:46 AM", "9:38 PM"],
-                     ["YL5", "Santalon-Annapolis", "Quezon City", "4:49 AM", "9:41 PM"],
-                     ["YL6", "Ortigas", "Pasig City", "4:51 AM", "10:45 PM"],
-                     ["YL7", "Shaw Boulevard", "Mandaluyong City", "4:52 AM", "10:46 PM"],
-                     ["YL8", "Boni", "Mandaluyong City", "4:54 AM", "10:48 PM"],
-                     ["YL9", "Guadalupe", "Makati City", "4:56 AM", "10:50 PM"],
-                     ["YL10", "Buendia", "Makati City", "5:00 AM", "10:54 PM"],
-                     ["YL11", "Ayala", "Makati City", "5:02 AM", "10:56 PM"],
-                     ["YL12", "Magallanes", "Makati City", "5:04 AM", "10:56 PM"],
-                     ["YL13", "Taft Avenue", "Makati City", "last station",  "last station"]]
+                    ["YL1", "North Avenue", "Quezon City", "4:36 AM", "10:30 PM"],
+                    ["YL2", "Quezon Avenue", "Quezon City", "4:38 AM", "10:32 PM"],
+                    ["YL3", "GMA - Kamuning", "Quezon City", "4:40 AM", "10:34 PM"],
+                    ["YL4", "Araneta Center-Cubao", "Quezon City", "4:44 AM", "10:38 PM"],
+                    ["YL5", "Santalon-Annapolis", "Quezon City", "4:47 AM", "10:41 PM"],
+                    ["YL6", "Ortigas", "Pasig City", "4:51 AM", "10:45 PM"],
+                    ["YL7", "Shaw Boulevard", "Mandaluyong City", "4:52 AM", "10:46 PM"],
+                    ["YL8", "Boni", "Mandaluyong City", "4:54 AM", "10:48 PM"],
+                    ["YL9", "Guadalupe", "Makati City", "4:56 AM", "10:50 PM"],
+                    ["YL10", "Buendia", "Makati City", "5:00 AM", "10:54 PM"],
+                    ["YL11", "Ayala", "Makati City", "5:02 AM", "10:56 PM"],
+                    ["YL12", "Magallanes", "Makati City", "5:04 AM", "10:58 PM"],
+                    ["YL13", "Taft Avenue", "Pasay City", "last station",  "last station"]]
+    
+    station_hours = [["4:36", "22:30"],  
+                    ["4:38", "22:32"],
+                    ["4:40", "22:34"],      
+                    ["4:44", "22:38"],      
+                    ["4:47", "22:41"],  
+                    ["4:51", "22:45"],  
+                    ["4:52", "22:46"],  
+                    ["4:54", "22:48"],  
+                    ["4:56", "22:50"],  
+                    ["5:00", "22:54"],  
+                    ["5:02", "22:56"],
+                    ["5:04", "22:58"]]
 
-    station_hours =   [["4:36", "22:30"],
-                     ["4:38", "22:32"],
-                     ["4:40", "22:34"],
-                     ["4:46", "21:38"],
-                     ["4:49", "21:41"],
-                     ["4:51", "22:45"],
-                     ["4:52", "22:46"],
-                     ["4:54", "22:48"],
-                     ["4:56", "22:50"],
-                     ["5:00", "22:54"],
-                     ["5:02", "22:56"],
-                     ["5:04", "22:56"]]
     train_status = ["On Time", "Minor Delay", "Adjusted Last Trip"]
     
     shift = 1
