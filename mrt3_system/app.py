@@ -146,7 +146,7 @@ elif travel_direction == "Southbound":
                     ["YL11", "Ayala", "Makati City", "5:02 AM", "10:56 PM"],
                     ["YL12", "Magallanes", "Makati City", "5:04 AM", "10:58 PM"],
                     ["YL13", "Taft Avenue", "Pasay City", "last station",  "last station"]]
-    
+
     station_hours = [["4:36", "22:30"],  
                     ["4:38", "22:32"],
                     ["4:40", "22:34"],      
